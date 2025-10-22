@@ -1,7 +1,7 @@
 <html>
 <body>
-<!--StartFragment--><h3 id="this-page-serves-to-show-the-current-hardware-in-use" class="atx">This Page serves to show the current Hardware in use</h3>
-<h2 id="vr-googles" class="atx">Vr-Googles:</h2>
+This Page serves to show the current Hardware in use
+<!--StartFragment--><h2 id="vr-googles" class="atx">Vr-Googles:</h2>
 <p>Current Model: Meta Quest 2
 Specifications:</p>
 
