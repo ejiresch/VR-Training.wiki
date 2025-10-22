@@ -7,4 +7,4 @@
 
 
 ## Previous Teams
-   To be added
+*     To be added
