@@ -12,7 +12,7 @@ Info | Manufacturer | Oculus
   | Platform | Oculus Home, SteamVRFacebook account required
   | Announced | September 16, 2020
   | Release Date | October 13, 2020
-  | Retail Price | 299 with controllers64 GB model: 299 (discontinued), 256 GB model: $349
+  | Retail Price | 299 with controllers 64 GB model: 299 (discontinued), 256 GB model: $349
 Optics | Optics | Fresnel lenses
   | Ocularity | Binocular
   | IPD Range | 58-68 mm hardware adjustable (manual)3 fixed IPD settings: 58mm, 63mm, 68mm
