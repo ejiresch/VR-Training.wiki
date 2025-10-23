@@ -16,7 +16,7 @@ Info | Manufacturer | Oculus
 Optics | Optics | Fresnel lenses
   | Ocularity | Binocular
   | IPD Range | 58-68 mm hardware adjustable (manual)3 fixed IPD settings: 58mm, 63mm, 68mm
-  | Adjustable Diopter |  
+  | Adjustable Diopter |  N/A
   | Passthrough | Grayscale via tracking cameras
 Display | Display Type | Single Fast switch LCD binocular
   | Subpixel Layout | RGB stripe3 subpixels per pixel
@@ -29,21 +29,21 @@ Image | Visible FoV | 97° horizontal93° verticalFoV ranges between 85° and 
   | Binocular Overlap | 90°
   | Average Pixel Density | 18.88 PPD horizontal18.69 PPD vertical
   | Peak Pixel Density | 20 PPD
-  | Foveated Rendering |  
+  | Foveated Rendering |  N/A
 Device | Dimensions | 191.5 x 102 x 142.5 mm without headstrap
   | Weight | 503 g with headstrap
   | Material | Plastic, foam facial interface
   | Headstrap | Flexible fabric strap
-  | Haptics |  
+  | Haptics |  N/A
   | Colors | White
   | Compliances |  
 Tracking | Tracking Type | 6 DoF Inside-out via 4 integrated cameras
   | Tracking Frequency | 1000 HzTracking cameras: 60 Hz
-  | Base Stations |  
-  | Eye Tracking |  
-  | Face Tracking |  
+  | Base Stations |  N/A
+  | Eye Tracking |  N/A
+  | Face Tracking |  N/A
   | Hand Tracking |  
-  | Body Tracking |  
+  | Body Tracking |  N/A
 Controllers | Controllers | 2 x Oculus Touch (third generation) 6 DoF
   | Weight | 126 g*Excluding battery
   | Input Methods | Capacitive face buttons, capacitive joystick, capacitive touch pad, capacitive index trigger, middle finger trigger
@@ -65,7 +65,7 @@ System | Operating System | Android 10
   | GPU | Adreno 650
 Storage | Memory | 6 GB
   | Storage | 128 GB256 GB also available, 64 GB model discontinued
-  | SD Card Slot |  
+  | SD Card Slot |  N/A
   |   |  
 Battery | Battery Capacity | 3640 mAh
   | Battery Life | 3 hours
