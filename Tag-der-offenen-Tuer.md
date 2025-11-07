@@ -8,3 +8,7 @@ Gruppe 1 12:00
 
 Gruppe 2 Uhrzeit
 
+| Name | Description | Steps to Reproduce | Status |
+|------|-------------|-------------------|--------|
+| Login fails | User cannot log in using correct password | 1. Open login page<br>2. Enter valid user/password<br>3. Click “Login” | Unresolved |
+| UI glitch on mobile | Menu overlaps text on small screens | 1. Open site on phone<br>2. Open main menu | Unresolved |
