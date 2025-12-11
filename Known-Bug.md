@@ -7,5 +7,7 @@
 | 3. Syring doesn't respawn after fallign behind cabinet                        | if syring falls behind cabinet it doesn't respawn                              | Add Respawn item button and or a respawn hitbox         |
 | 4. Syring grows in size in Task 1 after each use at the "sonde" | possible worngful rescalling of the syring | look at code and animation of syring to get it to reset properly
 | 5. Hand script throws Nullreference Exception | hand is not set | Help
+| 6. Cuffline funktioniert absolut nicht | Fleigt herum schnurr geht nicht keine ahnugn was los ist| Help
+
 
 # Solved Bugs
