@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><p>Productfunctions</p>
+<!--StartFragment--><h1 id="productfunctions" class="atx">Productfunctions</h1>
 <h2 id="current-functions" class="atx">Current Functions</h2>
 <p>All (already implemented) Productfunctions.</p>
 
