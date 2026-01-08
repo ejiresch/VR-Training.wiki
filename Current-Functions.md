@@ -1,28 +1,23 @@
-## Playerfunctions
+<html>
+<body>
+<!--StartFragment--><p>Productfunctions</p>
+<h2 id="current-functions" class="atx">Current Functions</h2>
+<p>All (already implemented) Productfunctions.</p>
 
-| Function | Description                                                                                                                                                                   |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| /LF0010/ | **Putting on Gloves**<br/>Putting on Gloves before specific prozedures                                                                                                        |
-| /LF0020/ | **Filling up Syringe**<br/>Filling up the Syringe with Water or other Liquid by interacting with it while its touching/snaped to a Container                                  |
-| /LF0030/ | **Emptying Syringe**<br/>Emptying syringe into a port on the BW for Example the "Sonde"                                                                                       |
-| /LF0040/ | **Crushing Medicine**<br/>Crusching Medicine with a mortar to make powder wich can be added to water                                                                          |
-| /LF0050/ | **Opening / Closing the "Sonde"**<br/>Interacting with the "Sonde" opens it so that you can flush it, instert medicine or food / closes it so nothing comes spilling back out |
-| /LF0060/ | ****                                                                                                                                                                          |
-| /LF0070/ |                                                                                                                                                                               |
-| /LF0080/ |                                                                                                                                                                               |
-| /LF0090/ |                                                                                                                                                                               |
+Function | Description
+-- | --
+/LF0010/ | Putting on GlovesPutting on disposable gloves before performing specific procedures
+/LF0020/ | Filling SyringeFilling the syringe with water or another liquid by interacting with it while it is touching or snapped to a container
+/LF0030/ | Emptying SyringeEmptying the syringe into a port on the patient, for example into the feeding tube (sonde)
+/LF0040/ | Crushing MedicineCrushing medicine using a mortar to create powder that can be mixed with water
+/LF0050/ | Opening and Closing the Feeding TubeInteracting with the feeding tube opens it to flush, insert medicine or food, and closes it to prevent backflow
+/LF0060/ | Snapping Syringe into PlaceLocking the syringe into the correct position or connector
+/LF0070/ | Changing Disposable GlovesRemoving used gloves and putting on a new pair of disposable gloves
+/LF0080/ | Applying TherapyApplying therapy by injecting the syringe at the wrist
+/LF0090/ | Removing SyringeDetaching the syringe from the connector or port after use
 
-## Productdata
-| Function | Description                 |
-| -------- | --------------------------- |
-| /LD0010/ | BW Model                    |
-| /LD0020/ | Hand Model                  |
-| /LD0030/ | Glove Model                 |
-| /LD0040/ | Syringe Model               |
-| /LD0050/ | Mortar Model                |
-| /LD0060/ | Water & Medicine Glas Model |
-| /LD0070/ | Medicine Tablet Model       |
-| /LD0080/ | Food Bag Model              |
-| /LD0090/ |                             |
-| /LD0110/ |                             |
-| /LD0120/ |                             |
+
+<p>.</p>
+<!--EndFragment-->
+</body>
+</html>
