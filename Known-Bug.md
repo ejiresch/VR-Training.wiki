@@ -2,11 +2,11 @@
 
 | No. | Name | Description | Solution? |
 |-----|------|------------|-----------|
-| 3 | Syringe doesn't respawn after falling behind cabinet | If the syringe falls behind the cabinet, it doesn't respawn | Add a respawn item button and/or a respawn hitbox |
-| 5 | Hand script throws NullReferenceException | Hand is not set | Help |
-| 6 | Cuffline funktioniert absolut nicht | Fliegt herum, Schnur geht nicht, keine Ahnung was los ist | Help |
-| 7 | Syringe fills up with water/food in PEG Nahrung even after just depositing it into the "Sonde" | Fills again immediately after deposit | Investigate state reset logic |
-| 8 | Syringe is not working | Animation does not trigger correctly | Fix animation link problem |
+| 1 | Syringe doesn't respawn after falling behind cabinet | If the syringe falls behind the cabinet, it doesn't respawn | Add a respawn item button and/or a respawn hitbox |
+| 2 | Hand script throws NullReferenceException | Hand is not set | Help |
+| 3 | Cuffline funktioniert absolut nicht | Fliegt herum, Schnur geht nicht, keine Ahnung was los ist | Help |
+| 4 | Syringe fills up with water/food in PEG Nahrung even after just depositing it into the "Sonde" | Fills again immediately after deposit | Investigate state reset logic |
+| 5 | Syringe is not working | Animation does not trigger correctly | Fix animation link problem |
 
 # ✅ Solved Bugs
 
@@ -14,4 +14,4 @@
 |-----|------|------------|----------|
 | 1 | NullPointerException upon filling syringe with air in testroma | When the user tries to fill the syringe while not aiming at a pullable substance, a NullPointerException is thrown | Catch exception |
 | 2 | Pointer sticking to buttons | The user hovers over a button and the pointer emitted from the hand sticks to the button | Fixed |
-| 4 | Syringe grows in size in Task 1 after each use at the "sonde" | Possible wrongful rescaling of the syringe | Reset scale in code/animation |
+| 3 | Syringe grows in size in Task 1 after each use at the "sonde" | Possible wrongful rescaling of the syringe | Reset scale in code/animation |
