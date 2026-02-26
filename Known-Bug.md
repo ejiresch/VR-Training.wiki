@@ -1,4 +1,4 @@
-**Bitte jede nummer nur 1 mal verwenden**
+**Please use every number only once, they are supposed to be unique ids!**
 
 # 🐞 Unsolved Bugs
 
