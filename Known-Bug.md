@@ -12,6 +12,6 @@
 
 | No. | Name | Description | Solution |
 |-----|------|------------|----------|
-| 1 | NullPointerException upon filling syringe with air in testroma | When the user tries to fill the syringe while not aiming at a pullable substance, a NullPointerException is thrown | Catch exception |
-| 2 | Pointer sticking to buttons | The user hovers over a button and the pointer emitted from the hand sticks to the button | Fixed |
-| 3 | Syringe grows in size in Task 1 after each use at the "sonde" | Possible wrongful rescaling of the syringe | Reset scale in code/animation |
+| 6 | NullPointerException upon filling syringe with air in testroma | When the user tries to fill the syringe while not aiming at a pullable substance, a NullPointerException is thrown | Catch exception |
+| 7 | Pointer sticking to buttons | The user hovers over a button and the pointer emitted from the hand sticks to the button | Fixed |
+| 8 | Syringe grows in size in Task 1 after each use at the "sonde" | Possible wrongful rescaling of the syringe | Reset scale in code/animation |
