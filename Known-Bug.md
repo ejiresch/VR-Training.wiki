@@ -1,3 +1,5 @@
+**Bitte jede nummer nur 1 mal verwenden**
+
 # 🐞 Unsolved Bugs
 
 | No. | Name | Description | Solution? |
