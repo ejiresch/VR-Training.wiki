@@ -8,6 +8,8 @@
 | 3 | Cuffline funktioniert absolut nicht | Fliegt herum, Schnur geht nicht, schlechte physic simulation| rework completely |
 | 4 | Syringe fills up with water/food in PEG Nahrung even after just depositing it into the "Sonde" | Fills again immediately after deposit | Investigate state reset logic |
 | 5 | Syringe is not working | Animation does not trigger correctly | Fix animation link problem |
+| 9 | Klipp at the arm is static (no anim) | Animation doesn't trigger at all | look at triggers |
+| 10 | 
 
 # ✅ Solved Bugs
 
