@@ -1,4 +1,4 @@
-Release Checklist 
+# Release Checklist 
 - [ ] Lege eine Version Number fest ( MAJOR.MINOR.*PATCH , https://semver.org/ )
 - [ ] update die Version Number in Unity -> Player-Settings
 - [ ] Builde das Android APK, deploye auf Meta Quest 2
