@@ -7,6 +7,7 @@
 | 2 | Hand script throws NullReferenceException | HandPrefab is not set, needs more testing | // |
 | 3 | Cuffline funktioniert absolut nicht | Fliegt herum, Schnur geht nicht, schlechte physic simulation| rework completely |
 | 4 | Syringe fills up with water/food in PEG Nahrung even after just depositing it into the "Sonde" | Fills again immediately after deposit | Investigate state reset logic |
+| 9 | Klipp at the arm is static (no anim) | Animation doesn't trigger at all | Remodel Clamp|
 
 | 10 | 
 
@@ -14,7 +15,6 @@
 
 | No. | Name | Description | Solution? |
 |-----|------|------------|-----------|
-| 9 | Klipp at the arm is static (no anim) | Animation doesn't trigger at all | look at triggers |
 |  |  |  |  |
 
 # ✅ Solved Bugs
