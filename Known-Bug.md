@@ -11,6 +11,12 @@
 | 9 | Klipp at the arm is static (no anim) | Animation doesn't trigger at all | look at triggers |
 | 10 | 
 
+# 🔧 In work Bugs
+
+| No. | Name | Description | Solution? |
+|-----|------|------------|-----------|
+|  |  |  |  |
+
 # ✅ Solved Bugs
 
 | No. | Name | Description | Solution |
