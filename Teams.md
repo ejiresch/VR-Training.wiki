@@ -7,7 +7,7 @@
 
 ## Previous Teams
 
-##SJ 25/26
+## SJ 25/26
 
 *    Adrian Kovacevic(4CHiT 2021 -2027)
 *    Hanki Lee(4CHiT 2021 -2027)
