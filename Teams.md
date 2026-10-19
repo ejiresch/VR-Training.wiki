@@ -1,12 +1,18 @@
 ## Current Team
+
+*    Tobias Salomon(5CHiT 2021 -2027)
+*    Eric Wolf(5CHiT 2021 -2027)
+*    Ali Yilmaz(5DHiT 2021 - 2028)
+
+
+## Previous Teams
+
+##SJ 25/26
+
 *    Adrian Kovacevic(4CHiT 2021 -2027)
 *    Hanki Lee(4CHiT 2021 -2027)
 *    Tobias Salomon(4CHiT 2021 -2027)
 *    Eric Wolf(4CHiT 2021 -2027)
-
-
-
-## Previous Teams
 
 ## SJ 24/25
 
